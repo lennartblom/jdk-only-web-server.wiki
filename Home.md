@@ -4,7 +4,7 @@ From an architectural point of view, HTTP communication is just an interface to 
 
 The hexagonal architecture (often used in microservices) is suitable for this requirement. In our case, inbound HTTP calls go through the HTTP adapter into the business logic. The data generated or to be retrieved then flows to an external adapter. This architecture allows me a clean separation and above all an elegant reusability of the respective business logic. 
 
-After the training in the Java low-level implementation and conception phase was completed, I roughly prepared the respective process steps for the HTTP processing and the following business logic within a BPMN diagram. 
+After the training in the Java low-level implementation and conception phase was completed, I roughly prepared the respective process steps for the HTTP processing and the following business logic within a BPMN diagram ([Camunda Modeler](https://camunda.com/bpmn/tool/)). 
 
 This was followed by the implementation of a suitable HttpRequest class, which was to coordinate the necessary information for controlling the software components. Especially within the HttpRequest class it was advantageous to implement the programming routines using TDD. 
 
