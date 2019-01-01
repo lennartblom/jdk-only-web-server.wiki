@@ -24,7 +24,7 @@ In the context of a SCRUM retrospective I give the following personal summary af
 
 **What should I have done better?**
 
-1. HttpResponse return not abstracted
+1. HttpResponse not abstracted
 2. Tests for the whole process (were only sporadically approached by me via [Postman](https://github.com/postmanlabs) / Browser)
 
 
