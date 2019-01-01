@@ -14,7 +14,7 @@ As soon as the corresponding elements for the base HTTP server [feature #6](http
 
 
 In the context of a SCRUM retrospective I give the following personal summary after successful completion of the task:
-(After the rough template of Atlassian's Confluence)
+(Oriented by  [Atlassian's template](https://confluence.atlassian.com/doc/blog/2015/08/create-sprint-retrospective-and-demo-pages-like-a-boss) Confluence)
 
 **What did I do well?**
 
