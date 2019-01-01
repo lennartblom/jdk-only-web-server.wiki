@@ -10,7 +10,7 @@ This was followed by the implementation of a suitable HttpRequest class, which w
 
 Afterwards, it was possible to concentrate on the implementation of the respective services. By means of adapter-independent input parameters (basic data / DTOs), development is completely independent of HTTP handling for the beginning and can be created autonomously.
 
-As soon as the corresponding elements for the base HTTP server (feature #6) were completed, I decided to implement feature #3, feature #2, feature #12. So I could check directly if the chosen architecture approach pays off. Thus feature #5 could be realised afterwards with only a few adjustments to the evaluated DTOs and feature #4 without respective adjustments of the business logic.
+As soon as the corresponding elements for the base HTTP server [feature #6](https://github.com/lennartblom/jdk-only-http-server/issues/6) were completed, I decided to implement feature [feature #3](https://github.com/lennartblom/jdk-only-http-server/issues/3), [feature #2](https://github.com/lennartblom/jdk-only-http-server/issues/2) and [feature #12](https://github.com/lennartblom/jdk-only-http-server/issues/12). So I could check directly if the chosen architecture approach pays off. Thus [feature #5](https://github.com/lennartblom/jdk-only-http-server/issues/5) could be realised afterwards with only a few adjustments to the evaluated DTOs and [feature #4](https://github.com/lennartblom/jdk-only-http-server/issues/4) without respective adjustments of the business logic.
 
 
 In the context of a SCRUM retrospective I give the following personal summary after successful completion of the task:
@@ -25,7 +25,7 @@ In the context of a SCRUM retrospective I give the following personal summary af
 **What should I have done better?**
 
 1. HttpResponse return not abstracted
-2. Tests for the whole process (were only sporadically approached by me via Postman / Browser)
+2. Tests for the whole process (were only sporadically approached by me via [Postman](https://github.com/postmanlabs) / Browser)
 
 
 The resulting todos would then be: to put energy into the http response abstraction. This will surely result in the solution and improvement of the testability of the whole process.
